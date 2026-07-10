@@ -1,0 +1,13 @@
+# third-party / tooling (not part of the website)
+taste-skill/
+.agents/
+skills-lock.json
+
+# vercel / node
+.vercel/
+node_modules/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log
